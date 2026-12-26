@@ -75,3 +75,10 @@ def menu():
 
         elif choice == "6":
             print("Goodbye!")
+            break
+        else:
+            print("Invalvid option. Try again.")
+
+if __name__ == "__main__":
+    menu()
+# Create students.py:
