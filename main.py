@@ -1,0 +1,30 @@
+# Let's build a complete python project to demonstrate
+# and practice lists, tuples and sets using real-world examples
+# python data structures management system
+# 1. project overview
+# build a student manegment system that allows users to:
+# add and remove students.
+# store student imformation in lists.
+# store fixed student records in tuples.
+# use sets to prevent duplicate student IDs and course registrations.
+# search for students.
+# compare course registrations.
+# display reports.
+# 2. project structure
+# python-data-structures/
+# |
+# |---main.py
+# |---students.py
+# |---courses.py
+# |---reports.py
+# |---README.md
+# |---requirements.txt
+# 3. Data structures used
+# structure
+# purpose
+# example
+# list
+# store student records
+# students - []
+# tuple
+# store fixed information
