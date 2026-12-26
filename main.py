@@ -28,3 +28,16 @@
 # students - []
 # tuple
 # store fixed information
+# student = ("Jhon", 20)
+# set
+# store unique student IDs
+# student_ids = set()
+# 4. Build the project
+
+from students import add_student, display_students
+from students import remove_student
+from courses import register_course, display_courses
+
+students = []
+student_ids = set()
+courses = set()
