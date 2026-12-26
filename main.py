@@ -82,3 +82,17 @@ def menu():
 if __name__ == "__main__":
     menu()
 # Create students.py:
+def add_student(students, student_ids):
+    student_id = input("Student ID: ")
+    if student_id in student_ids:
+        print("student ID already exists!")
+        return
+    name = input("student name: ")
+    age = int(input("student age: "))
+    # Tuple: fixed student information
+    student = (student_id, name, age)
+
+    # list: stores student records
+    students.append(student)
+
+    
