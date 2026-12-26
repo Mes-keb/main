@@ -58,3 +58,20 @@ def menu():
         print("3. remove student")
         print("4. register course")
         print("5. display courses")
+        print("6. exit")
+
+        choice = input("choose an option: ")
+        if choice == "1":
+            add_student(students, student_ids)
+        elif choice == "2":
+            display_students(students)
+        elif choice == "3":
+            remove_student(students, student_ids)
+        elif choice == "4":
+            register_course(courses)
+
+        elif choice == "5":
+            display_courses(courses)
+
+        elif choice == "6":
+            print("Goodbye!")
