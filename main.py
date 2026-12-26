@@ -95,4 +95,6 @@ def add_student(students, student_ids):
     # list: stores student records
     students.append(student)
 
+    # set: prevents duplicate student IDs
+    student_ids.add(student_id)
     
